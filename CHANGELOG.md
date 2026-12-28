@@ -6,6 +6,10 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+### Fixed
+
+- A note under OBS-071 says that no published activity scheme holds the activities of a register yet, such as `record-filing` and `change-register-state`. Which specification publishes that scheme is to confirm in the next minor. No rule changes.
+
 ## [0.1.1] - 2026-11-14
 
 ### Fixed
