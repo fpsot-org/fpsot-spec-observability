@@ -154,5 +154,5 @@ Un outil qui a besoin d’un dossier par événement peut alors le construire ch
 |===
 |Version |Date |Changement
 |0.1.0 |2026-11-10 |Première version.
-|0.1.2 |Non publiée |Une note sous OBS-071 précise qu’aucun schéma d’activités ne contient encore les activités d’un registre.
+|0.1.2 |2026-12-30 |Une note sous OBS-071 précise qu’aucun schéma d’activités ne contient encore les activités d’un registre.
 |===

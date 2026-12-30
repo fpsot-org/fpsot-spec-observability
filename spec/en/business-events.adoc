@@ -152,5 +152,5 @@ A tool that needs one case per event can then build it in the same way each time
 |===
 |Version |Date |Change
 |0.1.0 |2026-11-10 |First version.
-|0.1.2 |Unreleased |A note under OBS-071 says that no activity scheme holds the activities of a register yet.
+|0.1.2 |2026-12-30 |A note under OBS-071 says that no activity scheme holds the activities of a register yet.
 |===
