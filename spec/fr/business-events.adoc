@@ -27,6 +27,14 @@ Le schéma DOIT suivre la spécification sur les vocabulaires, et l’inventaire
 Un code DOIT désigner une seule étape d’affaires, et le cycle de vie d’OBS-072 donne son état.
 Les libellés viennent du schéma dans les deux langues, et un système bilingue ne scinde jamais une activité.
 
+[NOTE]
+====
+Cette note est informative.
+Aucun schéma d’activités publié ne contient encore les activités d’un registre.
+L’assemblage de référence du registre emploie les codes `record-filing` et `change-register-state` sans un tel schéma.
+À confirmer dans la prochaine version mineure : la spécification qui publie le schéma d’activités d’un registre.
+====
+
 [[OBS-072]]
 *OBS-072.* Chaque événement d’affaires DOIT porter l’attribut `org.fpsot.lifecycle`, avec un code de ce tableau.
 
@@ -146,4 +154,5 @@ Un outil qui a besoin d’un dossier par événement peut alors le construire ch
 |===
 |Version |Date |Changement
 |0.1.0 |2026-11-10 |Première version.
+|0.1.2 |2026-12-30 |Une note sous OBS-071 précise qu’aucun schéma d’activités ne contient encore les activités d’un registre.
 |===
